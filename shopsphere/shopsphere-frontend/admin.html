@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h2>Admin Dashboard</h2>
+
+<button onclick="window.location='add-product.html'">Add Product</button>
+
+<div class="tabs">
+
+<button class="tab-btn active" onclick="showTab('productsTab', this)">
+Products
+</button>
+
+<button class="tab-btn" onclick="showTab('ordersTab', this)">
+Orders
+</button>
+
+</div>
+
+<div id="productsTab" class="tab-content">
+<div id="adminProducts"></div>
+</div>
+
+<div id="ordersTab" class="tab-content" style="display:none;">
+<div id="adminOrders"></div>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
